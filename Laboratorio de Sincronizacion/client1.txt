@@ -1,0 +1,7 @@
+Hi all!
+I am client1!
+I do nothing ..
+Happy valentines day.
+I can program in C.
+I can write semaphores too!
+Bye, everyone.
